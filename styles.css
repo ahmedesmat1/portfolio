@@ -1,0 +1,135 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #e0e0e0;
+    background: url('https://images.unsplash.com/photo-1516796181074-bf453fbfa3e6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHBvcnRmb2xpbyUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D');
+    background-color: #121212;
+    line-height: 1.6;
+}
+
+.cover-section {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1516796181074-bf453fbfa3e6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHBvcnRmb2xpbyUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D') no-repeat center center / cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.sidebar {
+    padding: 20px 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 180px; /* Slightly wider for better readability */
+    height: 100vh;
+    background: rgba(109, 109, 109, 0.884); /* Lighter transparency for elegance */
+    backdrop-filter: blur(15px) saturate(150%); /* Stronger blur & color pop */
+    -webkit-backdrop-filter: blur(15px) saturate(150%);
+    border-right: 1px solid rgba(255, 255, 255, 0.15); /* Slightly more visible border */
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.3); /* Softer, wider shadow */
+    transition: transform 0.3s ease, width 0.3s ease; /* Smooth width animation */
+    z-index: 1000; /* Stay above content */
+}
+
+/* Optional: Collapsed state for smaller screens */
+.sidebar.collapsed {
+    width: 60px;
+    padding: 20px 5px;
+}
+
+.sidebar:hover {
+    background: rgba(26, 26, 26, 0.6); /* Slightly darker on hover */
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.7); /* Deeper shadow on hover */
+}
+.nav-link {
+    color: #ffffff; /* White text color */
+    transition: color 0.3s ease, background-color 0.3s ease; /* Smooth transition */
+}
+
+.nav-link:hover {
+    color: #00bcd4; /* Accent color on hover */
+    background-color: rgba(255, 255, 255, 0.1); /* Slight background color change on hover */
+}
+.main-content {
+    margin-left: 260px;
+    padding: 20px;
+}
+
+.section {
+    padding: 80px 90px;
+    margin: 280px auto; /* Adds space around each section */
+    max-width: 800px;
+    background: rgba(0, 0, 0, 0.315); /* Dark section background with transparency */
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+    color: #034a79; /* Accent color */
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #034a79; /* Accent color */
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+}
+
+footer {
+    background: #000; /* Dark footer background */
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+.projects-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-item {
+    flex: 1;
+    min-width: 250px;
+    background: rgba(255, 255, 255, 0.05); /* Glassy background */
+    padding: 15px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Soft shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover effect */
+.project-item:hover {
+    transform: translateY(-8px) scale(1.02); /* Lift up slightly */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3); /* Bigger shadow */
+    background: rgba(255, 255, 255, 0.1); /* Slightly lighter on hover */
+}
+
+/* Optional: hover effect for image */
+.project-item img {
+    max-width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.project-item:hover img {
+    transform: scale(1.05); /* Slight zoom on hover */
+}
